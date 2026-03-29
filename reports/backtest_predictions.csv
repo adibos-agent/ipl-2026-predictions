@@ -1,0 +1,461 @@
+match_id,date,team1,team2,venue,predicted_winner,actual_winner,prob_team1,confidence,correct
+1175356,2019-03-23,Royal Challengers Bengaluru,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.3122655270302123,0.6877344729697876,True
+1175358,2019-03-24,Delhi Capitals,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Delhi Capitals,0.25644806909739654,0.7435519309026035,False
+1175357,2019-03-24,Sunrisers Hyderabad,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.2943925701962399,0.7056074298037601,True
+1175359,2019-03-25,Punjab Kings,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,0.25301502069009774,0.7469849793099023,False
+1175360,2019-03-26,Delhi Capitals,Chennai Super Kings,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,0.5011480259047063,0.5011480259047063,False
+1175361,2019-03-27,Kolkata Knight Riders,Punjab Kings,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.7438297428626003,0.7438297428626003,True
+1175362,2019-03-28,Mumbai Indians,Royal Challengers Bengaluru,M.Chinnaswamy Stadium,Mumbai Indians,Mumbai Indians,0.613602284472358,0.613602284472358,True
+1175363,2019-03-29,Rajasthan Royals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.23471312779113981,0.7652868722088602,True
+1175364,2019-03-30,Mumbai Indians,Punjab Kings,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Punjab Kings,0.32522337135730905,0.674776628642691,True
+1175367,2019-03-31,Chennai Super Kings,Rajasthan Royals,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.7296867621649936,0.7296867621649936,True
+1175366,2019-03-31,Sunrisers Hyderabad,Royal Challengers Bengaluru,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.5957268974287031,0.5957268974287031,True
+1175368,2019-04-01,Punjab Kings,Delhi Capitals,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Punjab Kings,0.5935462967923277,0.5935462967923277,True
+1175369,2019-04-02,Royal Challengers Bengaluru,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.2472475035235712,0.7527524964764288,True
+1175370,2019-04-03,Mumbai Indians,Chennai Super Kings,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.6336552325427017,0.6336552325427017,True
+1175371,2019-04-04,Delhi Capitals,Sunrisers Hyderabad,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,0.533716771141154,0.533716771141154,False
+1175372,2019-04-05,Royal Challengers Bengaluru,Kolkata Knight Riders,M.Chinnaswamy Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.4353733497476881,0.5646266502523118,True
+1178393,2019-04-06,Chennai Super Kings,Punjab Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.8090487480379899,0.8090487480379899,True
+1178394,2019-04-06,Mumbai Indians,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Mumbai Indians,0.29005969267041204,0.709940307329588,False
+1178395,2019-04-07,Royal Challengers Bengaluru,Delhi Capitals,M.Chinnaswamy Stadium,Delhi Capitals,Delhi Capitals,0.4523644171728613,0.5476355828271386,True
+1178396,2019-04-07,Rajasthan Royals,Kolkata Knight Riders,Sawai Mansingh Stadium,Rajasthan Royals,Kolkata Knight Riders,0.5050736042531703,0.5050736042531703,False
+1178397,2019-04-08,Sunrisers Hyderabad,Punjab Kings,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Punjab Kings,0.39385500757941555,0.6061449924205844,True
+1178398,2019-04-09,Kolkata Knight Riders,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.3367708114990356,0.6632291885009645,True
+1178399,2019-04-10,Punjab Kings,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.3213403357480751,0.6786596642519249,True
+1178400,2019-04-11,Rajasthan Royals,Chennai Super Kings,Sawai Mansingh Stadium,Rajasthan Royals,Chennai Super Kings,0.5019282327355338,0.5019282327355338,False
+1178401,2019-04-12,Kolkata Knight Riders,Delhi Capitals,Eden Gardens,Kolkata Knight Riders,Delhi Capitals,0.7409951718864601,0.7409951718864601,False
+1178402,2019-04-13,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,0.664187073103433,0.664187073103433,False
+1178403,2019-04-13,Punjab Kings,Royal Challengers Bengaluru,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Royal Challengers Bengaluru,0.6066060914689698,0.6066060914689698,False
+1178404,2019-04-14,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,0.6089604415740276,0.6089604415740276,False
+1178405,2019-04-14,Delhi Capitals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Delhi Capitals,0.2319567591216329,0.7680432408783671,False
+1178406,2019-04-15,Royal Challengers Bengaluru,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.24034801240442027,0.7596519875955797,True
+1178407,2019-04-16,Punjab Kings,Rajasthan Royals,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Punjab Kings,0.5908750867635314,0.5908750867635314,True
+1178408,2019-04-17,Chennai Super Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.40253840938029095,0.597461590619709,True
+1178409,2019-04-18,Mumbai Indians,Delhi Capitals,Arun Jaitley Stadium,Mumbai Indians,Mumbai Indians,0.5459123984804454,0.5459123984804454,True
+1178410,2019-04-19,Royal Challengers Bengaluru,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,0.2212350616908198,0.7787649383091801,False
+1178411,2019-04-20,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.4199335582702906,0.5800664417297094,True
+1178412,2019-04-20,Punjab Kings,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Delhi Capitals,0.3211115038756407,0.6788884961243593,True
+1178414,2019-04-21,Royal Challengers Bengaluru,Chennai Super Kings,M.Chinnaswamy Stadium,Chennai Super Kings,Royal Challengers Bengaluru,0.3471376093743765,0.6528623906256235,False
+1178413,2019-04-21,Kolkata Knight Riders,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.30959958033275203,0.690400419667248,True
+1178415,2019-04-22,Rajasthan Royals,Delhi Capitals,Sawai Mansingh Stadium,Rajasthan Royals,Delhi Capitals,0.6330732878635719,0.6330732878635719,False
+1178416,2019-04-23,Sunrisers Hyderabad,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.3084044493418609,0.691595550658139,True
+1178417,2019-04-24,Royal Challengers Bengaluru,Punjab Kings,M.Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5016491194467276,0.5016491194467276,True
+1178418,2019-04-25,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,0.5998521080971289,0.5998521080971289,False
+1178419,2019-04-26,Mumbai Indians,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,0.3371264174047202,0.6628735825952798,False
+1178420,2019-04-27,Sunrisers Hyderabad,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.35173676863159103,0.6482632313684089,True
+1178422,2019-04-28,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.5850663566846105,0.5850663566846105,True
+1178421,2019-04-28,Delhi Capitals,Royal Challengers Bengaluru,Arun Jaitley Stadium,Delhi Capitals,Delhi Capitals,0.7223808731523426,0.7223808731523426,True
+1178423,2019-04-29,Sunrisers Hyderabad,Punjab Kings,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.6489372812177526,0.6489372812177526,True
+1178425,2019-05-01,Chennai Super Kings,Delhi Capitals,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.7604211994842711,0.7604211994842711,True
+1178427,2019-05-03,Punjab Kings,Kolkata Knight Riders,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Kolkata Knight Riders,0.5201400718504849,0.5201400718504849,False
+1178429,2019-05-04,Sunrisers Hyderabad,Royal Challengers Bengaluru,M.Chinnaswamy Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,0.5643165492998875,0.5643165492998875,False
+1178428,2019-05-04,Rajasthan Royals,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Delhi Capitals,0.36222568938918087,0.6377743106108191,True
+1178430,2019-05-05,Chennai Super Kings,Punjab Kings,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Punjab Kings,0.4878891280985951,0.5121108719014049,True
+1178431,2019-05-05,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.2884452536448155,0.7115547463551846,True
+1181764,2019-05-07,Chennai Super Kings,Mumbai Indians,MA Chidambaram Stadium,Chennai Super Kings,Mumbai Indians,0.7157889689855849,0.7157889689855849,False
+1181766,2019-05-08,Sunrisers Hyderabad,Delhi Capitals,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Sunrisers Hyderabad,Delhi Capitals,0.5004816173994527,0.5004816173994527,False
+1181767,2019-05-10,Delhi Capitals,Chennai Super Kings,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.4700035737712849,0.5299964262287151,True
+1181768,2019-05-12,Mumbai Indians,Chennai Super Kings,Rajiv Gandhi International Stadium,Mumbai Indians,Mumbai Indians,0.5717207899850346,0.5717207899850346,True
+1216492,2020-09-19,Mumbai Indians,Chennai Super Kings,Sheikh Zayed Stadium,Mumbai Indians,Chennai Super Kings,0.6242098281805547,0.6242098281805547,False
+1216534,2020-09-21,Royal Challengers Bengaluru,Sunrisers Hyderabad,Dubai International Cricket Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,0.4378221469362826,0.5621778530637174,False
+1216496,2020-09-22,Rajasthan Royals,Chennai Super Kings,Sharjah Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.5441041476164319,0.5441041476164319,True
+1216508,2020-09-23,Mumbai Indians,Kolkata Knight Riders,Sheikh Zayed Stadium,Mumbai Indians,Mumbai Indians,0.666125292572611,0.666125292572611,True
+1216510,2020-09-24,Punjab Kings,Royal Challengers Bengaluru,Dubai International Cricket Stadium,Punjab Kings,Punjab Kings,0.5062007111250987,0.5062007111250987,True
+1216539,2020-09-25,Delhi Capitals,Chennai Super Kings,Dubai International Cricket Stadium,Delhi Capitals,Delhi Capitals,0.5191755790735977,0.5191755790735977,True
+1216545,2020-09-26,Sunrisers Hyderabad,Kolkata Knight Riders,Sheikh Zayed Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.4568809616343469,0.5431190383656531,True
+1216527,2020-09-27,Punjab Kings,Rajasthan Royals,Sharjah Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.39842685103134123,0.6015731489686588,True
+1216532,2020-09-29,Sunrisers Hyderabad,Delhi Capitals,Sheikh Zayed Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.5389500861585435,0.5389500861585435,True
+1216504,2020-09-30,Kolkata Knight Riders,Rajasthan Royals,Dubai International Cricket Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5777287827628256,0.5777287827628256,True
+1216503,2020-10-01,Mumbai Indians,Punjab Kings,Sheikh Zayed Stadium,Mumbai Indians,Mumbai Indians,0.6922556892310406,0.6922556892310406,True
+1216516,2020-10-02,Sunrisers Hyderabad,Chennai Super Kings,Dubai International Cricket Stadium,Chennai Super Kings,Sunrisers Hyderabad,0.34058555768232723,0.6594144423176728,False
+1216514,2020-10-03,Rajasthan Royals,Royal Challengers Bengaluru,Sheikh Zayed Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.4341963122206926,0.5658036877793073,True
+1216515,2020-10-03,Delhi Capitals,Kolkata Knight Riders,Sharjah Cricket Stadium,Delhi Capitals,Delhi Capitals,0.5541345725926601,0.5541345725926601,True
+1216513,2020-10-04,Punjab Kings,Chennai Super Kings,Dubai International Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.3316470407441841,0.668352959255816,True
+1216538,2020-10-04,Mumbai Indians,Sunrisers Hyderabad,Sharjah Cricket Stadium,Mumbai Indians,Mumbai Indians,0.6108726110660198,0.6108726110660198,True
+1216519,2020-10-05,Delhi Capitals,Royal Challengers Bengaluru,Dubai International Cricket Stadium,Delhi Capitals,Delhi Capitals,0.5198032485136642,0.5198032485136642,True
+1216511,2020-10-06,Mumbai Indians,Rajasthan Royals,Sheikh Zayed Stadium,Mumbai Indians,Mumbai Indians,0.534403688020782,0.534403688020782,True
+1216501,2020-10-07,Kolkata Knight Riders,Chennai Super Kings,Sheikh Zayed Stadium,Chennai Super Kings,Kolkata Knight Riders,0.45198966280654895,0.548010337193451,False
+1216542,2020-10-08,Sunrisers Hyderabad,Punjab Kings,Dubai International Cricket Stadium,Punjab Kings,Sunrisers Hyderabad,0.4585743829333983,0.5414256170666016,False
+1216500,2020-10-09,Delhi Capitals,Rajasthan Royals,Sharjah Cricket Stadium,Rajasthan Royals,Delhi Capitals,0.4621353888040255,0.5378646111959745,False
+1216525,2020-10-10,Royal Challengers Bengaluru,Chennai Super Kings,Dubai International Cricket Stadium,Chennai Super Kings,Royal Challengers Bengaluru,0.40747369675476075,0.5925263032452392,False
+1216523,2020-10-10,Kolkata Knight Riders,Punjab Kings,Sheikh Zayed Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5394817349691622,0.5394817349691622,True
+1216507,2020-10-11,Sunrisers Hyderabad,Rajasthan Royals,Dubai International Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.3833210965606703,0.6166789034393296,True
+1216529,2020-10-11,Delhi Capitals,Mumbai Indians,Sheikh Zayed Stadium,Delhi Capitals,Mumbai Indians,0.6164610062041295,0.6164610062041295,False
+1216540,2020-10-12,Royal Challengers Bengaluru,Kolkata Knight Riders,Sharjah Cricket Stadium,Kolkata Knight Riders,Royal Challengers Bengaluru,0.4876134796952329,0.5123865203047671,False
+1216528,2020-10-13,Chennai Super Kings,Sunrisers Hyderabad,Dubai International Cricket Stadium,Sunrisers Hyderabad,Chennai Super Kings,0.47176137639925186,0.5282386236007481,False
+1216543,2020-10-14,Delhi Capitals,Rajasthan Royals,Dubai International Cricket Stadium,Rajasthan Royals,Delhi Capitals,0.4966079028094722,0.5033920971905278,False
+1216531,2020-10-15,Royal Challengers Bengaluru,Punjab Kings,Sharjah Cricket Stadium,Punjab Kings,Punjab Kings,0.4736443423378158,0.5263556576621842,True
+1216526,2020-10-16,Kolkata Knight Riders,Mumbai Indians,Sheikh Zayed Stadium,Kolkata Knight Riders,Mumbai Indians,0.5500077917709829,0.5500077917709829,False
+1216522,2020-10-17,Rajasthan Royals,Royal Challengers Bengaluru,Dubai International Cricket Stadium,Rajasthan Royals,Royal Challengers Bengaluru,0.5169787826155855,0.5169787826155855,False
+1216509,2020-10-17,Chennai Super Kings,Delhi Capitals,Sharjah Cricket Stadium,Chennai Super Kings,Delhi Capitals,0.5902091093292325,0.5902091093292325,False
+1216533,2020-10-19,Chennai Super Kings,Rajasthan Royals,Sheikh Zayed Stadium,Chennai Super Kings,Rajasthan Royals,0.5207257378124469,0.5207257378124469,False
+1216546,2020-10-20,Delhi Capitals,Punjab Kings,Dubai International Cricket Stadium,Delhi Capitals,Punjab Kings,0.6026076602039878,0.6026076602039878,False
+1216494,2020-10-21,Kolkata Knight Riders,Royal Challengers Bengaluru,Sheikh Zayed Stadium,Kolkata Knight Riders,Royal Challengers Bengaluru,0.6143485376282916,0.6143485376282916,False
+1216518,2020-10-22,Rajasthan Royals,Sunrisers Hyderabad,Dubai International Cricket Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.44509879334103947,0.5549012066589605,True
+1216521,2020-10-23,Chennai Super Kings,Mumbai Indians,Sharjah Cricket Stadium,Chennai Super Kings,Mumbai Indians,0.5139963262947058,0.5139963262947058,False
+1216497,2020-10-24,Kolkata Knight Riders,Delhi Capitals,Sheikh Zayed Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5378345908087964,0.5378345908087964,True
+1216498,2020-10-24,Punjab Kings,Sunrisers Hyderabad,Dubai International Cricket Stadium,Sunrisers Hyderabad,Punjab Kings,0.4413604203339558,0.5586395796660442,False
+1216541,2020-10-25,Mumbai Indians,Rajasthan Royals,Sheikh Zayed Stadium,Mumbai Indians,Rajasthan Royals,0.666063037049714,0.666063037049714,False
+1216544,2020-10-25,Royal Challengers Bengaluru,Chennai Super Kings,Dubai International Cricket Stadium,Royal Challengers Bengaluru,Chennai Super Kings,0.5258565554308303,0.5258565554308303,False
+1216520,2020-10-26,Kolkata Knight Riders,Punjab Kings,Sharjah Cricket Stadium,Kolkata Knight Riders,Punjab Kings,0.6237660822635787,0.6237660822635787,False
+1216524,2020-10-27,Sunrisers Hyderabad,Delhi Capitals,Dubai International Cricket Stadium,Delhi Capitals,Sunrisers Hyderabad,0.4209960983033866,0.5790039016966134,False
+1216499,2020-10-28,Royal Challengers Bengaluru,Mumbai Indians,Sheikh Zayed Stadium,Royal Challengers Bengaluru,Mumbai Indians,0.5021496171701924,0.5021496171701924,False
+1216536,2020-10-29,Kolkata Knight Riders,Chennai Super Kings,Dubai International Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.48732994484576425,0.5126700551542358,True
+1216537,2020-10-30,Punjab Kings,Rajasthan Royals,Sheikh Zayed Stadium,Punjab Kings,Rajasthan Royals,0.5750577307047208,0.5750577307047208,False
+1216502,2020-10-31,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sharjah Cricket Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,0.5133197586517836,0.5133197586517836,False
+1216535,2020-10-31,Delhi Capitals,Mumbai Indians,Dubai International Cricket Stadium,Mumbai Indians,Mumbai Indians,0.45336394335458524,0.5466360566454147,True
+1216530,2020-11-01,Kolkata Knight Riders,Rajasthan Royals,Dubai International Cricket Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5503287687645013,0.5503287687645013,True
+1216506,2020-11-01,Punjab Kings,Chennai Super Kings,Sheikh Zayed Stadium,Chennai Super Kings,Chennai Super Kings,0.49198613931425167,0.5080138606857483,True
+1216505,2020-11-02,Royal Challengers Bengaluru,Delhi Capitals,Sheikh Zayed Stadium,Delhi Capitals,Delhi Capitals,0.4245505254960271,0.5754494745039729,True
+1216495,2020-11-03,Mumbai Indians,Sunrisers Hyderabad,Sharjah Cricket Stadium,Mumbai Indians,Sunrisers Hyderabad,0.6443059263440497,0.6443059263440497,False
+1237177,2020-11-05,Mumbai Indians,Delhi Capitals,Dubai International Cricket Stadium,Mumbai Indians,Mumbai Indians,0.6209338029710485,0.6209338029710485,True
+1237178,2020-11-06,Royal Challengers Bengaluru,Sunrisers Hyderabad,Sheikh Zayed Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,0.5556213364549306,0.5556213364549306,False
+1237180,2020-11-08,Delhi Capitals,Sunrisers Hyderabad,Sheikh Zayed Stadium,Delhi Capitals,Delhi Capitals,0.5602882475096446,0.5602882475096446,True
+1237181,2020-11-10,Delhi Capitals,Mumbai Indians,Dubai International Cricket Stadium,Mumbai Indians,Mumbai Indians,0.4797967476382215,0.5202032523617786,True
+1254058,2021-04-09,Mumbai Indians,Royal Challengers Bengaluru,MA Chidambaram Stadium,Mumbai Indians,Royal Challengers Bengaluru,0.6016748445326963,0.6016748445326963,False
+1254059,2021-04-10,Chennai Super Kings,Delhi Capitals,Wankhede Stadium,Chennai Super Kings,Delhi Capitals,0.5448474993900987,0.5448474993900987,False
+1254060,2021-04-11,Kolkata Knight Riders,Sunrisers Hyderabad,MA Chidambaram Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5020819097986067,0.5020819097986067,True
+1254061,2021-04-12,Punjab Kings,Rajasthan Royals,Wankhede Stadium,Rajasthan Royals,Punjab Kings,0.49152882306025936,0.5084711769397406,False
+1254062,2021-04-13,Mumbai Indians,Kolkata Knight Riders,MA Chidambaram Stadium,Mumbai Indians,Mumbai Indians,0.7217586615307472,0.7217586615307472,True
+1254063,2021-04-14,Royal Challengers Bengaluru,Sunrisers Hyderabad,MA Chidambaram Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,0.3147817872275907,0.6852182127724094,False
+1254064,2021-04-15,Delhi Capitals,Rajasthan Royals,Wankhede Stadium,Rajasthan Royals,Rajasthan Royals,0.41908005192964853,0.5809199480703515,True
+1254065,2021-04-16,Punjab Kings,Chennai Super Kings,Wankhede Stadium,Chennai Super Kings,Chennai Super Kings,0.33231052304922976,0.6676894769507702,True
+1254066,2021-04-17,Mumbai Indians,Sunrisers Hyderabad,MA Chidambaram Stadium,Mumbai Indians,Mumbai Indians,0.5077473294588695,0.5077473294588695,True
+1254067,2021-04-18,Royal Challengers Bengaluru,Kolkata Knight Riders,MA Chidambaram Stadium,Kolkata Knight Riders,Royal Challengers Bengaluru,0.4295997947565117,0.5704002052434882,False
+1254068,2021-04-18,Punjab Kings,Delhi Capitals,Wankhede Stadium,Delhi Capitals,Delhi Capitals,0.4175156212506141,0.5824843787493859,True
+1254069,2021-04-19,Chennai Super Kings,Rajasthan Royals,Wankhede Stadium,Chennai Super Kings,Chennai Super Kings,0.6035165222367416,0.6035165222367416,True
+1254070,2021-04-20,Mumbai Indians,Delhi Capitals,MA Chidambaram Stadium,Mumbai Indians,Delhi Capitals,0.6501701395264072,0.6501701395264072,False
+1254072,2021-04-21,Chennai Super Kings,Kolkata Knight Riders,Wankhede Stadium,Chennai Super Kings,Chennai Super Kings,0.5105462767392414,0.5105462767392414,True
+1254071,2021-04-21,Punjab Kings,Sunrisers Hyderabad,MA Chidambaram Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.3181406288170493,0.6818593711829507,True
+1254073,2021-04-22,Rajasthan Royals,Royal Challengers Bengaluru,Wankhede Stadium,Rajasthan Royals,Royal Challengers Bengaluru,0.5357280780382465,0.5357280780382465,False
+1254074,2021-04-23,Mumbai Indians,Punjab Kings,MA Chidambaram Stadium,Mumbai Indians,Punjab Kings,0.6236773754555492,0.6236773754555492,False
+1254075,2021-04-24,Kolkata Knight Riders,Rajasthan Royals,Wankhede Stadium,Rajasthan Royals,Rajasthan Royals,0.48854963734684387,0.5114503626531561,True
+1254076,2021-04-25,Chennai Super Kings,Royal Challengers Bengaluru,Wankhede Stadium,Chennai Super Kings,Chennai Super Kings,0.6407166066241368,0.6407166066241368,True
+1254078,2021-04-26,Punjab Kings,Kolkata Knight Riders,Narendra Modi Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.4102764098544211,0.5897235901455788,True
+1254079,2021-04-27,Royal Challengers Bengaluru,Delhi Capitals,Narendra Modi Stadium,Delhi Capitals,Royal Challengers Bengaluru,0.4780913738064779,0.5219086261935221,False
+1254080,2021-04-28,Sunrisers Hyderabad,Chennai Super Kings,Arun Jaitley Stadium,Chennai Super Kings,Chennai Super Kings,0.4575781992913322,0.5424218007086679,True
+1254082,2021-04-29,Kolkata Knight Riders,Delhi Capitals,Narendra Modi Stadium,Delhi Capitals,Delhi Capitals,0.36743381474894826,0.6325661852510518,True
+1254081,2021-04-29,Rajasthan Royals,Mumbai Indians,Arun Jaitley Stadium,Mumbai Indians,Mumbai Indians,0.39212113616922245,0.6078788638307775,True
+1254083,2021-04-30,Punjab Kings,Royal Challengers Bengaluru,Narendra Modi Stadium,Punjab Kings,Punjab Kings,0.5786089766075609,0.5786089766075609,True
+1254084,2021-05-01,Chennai Super Kings,Mumbai Indians,Arun Jaitley Stadium,Chennai Super Kings,Mumbai Indians,0.5222613102676269,0.5222613102676269,False
+1254086,2021-05-02,Punjab Kings,Delhi Capitals,Narendra Modi Stadium,Delhi Capitals,Delhi Capitals,0.4734028922189301,0.5265971077810698,True
+1254085,2021-05-02,Rajasthan Royals,Sunrisers Hyderabad,Arun Jaitley Stadium,Sunrisers Hyderabad,Rajasthan Royals,0.46138348880684377,0.5386165111931562,False
+1254104,2021-09-19,Chennai Super Kings,Mumbai Indians,Dubai International Cricket Stadium,Mumbai Indians,Chennai Super Kings,0.45903578871673145,0.5409642112832685,False
+1254087,2021-09-20,Royal Challengers Bengaluru,Kolkata Knight Riders,Zayed Cricket Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.46025828910943006,0.53974171089057,True
+1254111,2021-09-21,Rajasthan Royals,Punjab Kings,Dubai International Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.5314411574127236,0.5314411574127236,True
+1254105,2021-09-22,Sunrisers Hyderabad,Delhi Capitals,Dubai International Cricket Stadium,Delhi Capitals,Delhi Capitals,0.46650270828199597,0.5334972917180041,True
+1254096,2021-09-23,Mumbai Indians,Kolkata Knight Riders,Zayed Cricket Stadium,Mumbai Indians,Kolkata Knight Riders,0.6379685249934324,0.6379685249934324,False
+1254113,2021-09-24,Royal Challengers Bengaluru,Chennai Super Kings,Sharjah Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.4427161351503575,0.5572838648496425,True
+1254097,2021-09-25,Delhi Capitals,Rajasthan Royals,Zayed Cricket Stadium,Delhi Capitals,Delhi Capitals,0.562644216603375,0.562644216603375,True
+1254107,2021-09-25,Punjab Kings,Sunrisers Hyderabad,Sharjah Cricket Stadium,Sunrisers Hyderabad,Punjab Kings,0.3451823948517525,0.6548176051482475,False
+1254108,2021-09-26,Royal Challengers Bengaluru,Mumbai Indians,Dubai International Cricket Stadium,Mumbai Indians,Royal Challengers Bengaluru,0.33661240647462193,0.6633875935253781,False
+1254098,2021-09-26,Kolkata Knight Riders,Chennai Super Kings,Zayed Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.46878455486189496,0.531215445138105,True
+1254100,2021-09-27,Rajasthan Royals,Sunrisers Hyderabad,Dubai International Cricket Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.4316424514427269,0.5683575485572732,True
+1254099,2021-09-28,Punjab Kings,Mumbai Indians,Zayed Cricket Stadium,Mumbai Indians,Mumbai Indians,0.33033086415648527,0.6696691358435147,True
+1254092,2021-09-28,Delhi Capitals,Kolkata Knight Riders,Sharjah Cricket Stadium,Delhi Capitals,Kolkata Knight Riders,0.5499348721335918,0.5499348721335918,False
+1254103,2021-09-29,Rajasthan Royals,Royal Challengers Bengaluru,Dubai International Cricket Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.49573950685355883,0.5042604931464412,True
+1254091,2021-09-30,Sunrisers Hyderabad,Chennai Super Kings,Sharjah Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.4365578845412077,0.5634421154587923,True
+1254102,2021-10-01,Kolkata Knight Riders,Punjab Kings,Dubai International Cricket Stadium,Kolkata Knight Riders,Punjab Kings,0.5807225319550894,0.5807225319550894,False
+1254112,2021-10-02,Mumbai Indians,Delhi Capitals,Sharjah Cricket Stadium,Mumbai Indians,Delhi Capitals,0.5949898308235912,0.5949898308235912,False
+1254089,2021-10-02,Chennai Super Kings,Rajasthan Royals,Zayed Cricket Stadium,Chennai Super Kings,Rajasthan Royals,0.5302407491421509,0.5302407491421509,False
+1254090,2021-10-03,Royal Challengers Bengaluru,Punjab Kings,Sharjah Cricket Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5820825415941704,0.5820825415941704,True
+1254109,2021-10-03,Sunrisers Hyderabad,Kolkata Knight Riders,Dubai International Cricket Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.47263177663834044,0.5273682233616596,True
+1254110,2021-10-04,Chennai Super Kings,Delhi Capitals,Dubai International Cricket Stadium,Chennai Super Kings,Delhi Capitals,0.5749578456096202,0.5749578456096202,False
+1254093,2021-10-05,Rajasthan Royals,Mumbai Indians,Sharjah Cricket Stadium,Mumbai Indians,Mumbai Indians,0.3587512059915247,0.6412487940084752,True
+1254095,2021-10-06,Sunrisers Hyderabad,Royal Challengers Bengaluru,Zayed Cricket Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.5027925451384934,0.5027925451384934,True
+1254106,2021-10-07,Kolkata Knight Riders,Rajasthan Royals,Sharjah Cricket Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5313556018651282,0.5313556018651282,True
+1254094,2021-10-07,Chennai Super Kings,Punjab Kings,Dubai International Cricket Stadium,Chennai Super Kings,Punjab Kings,0.5958980924800971,0.5958980924800971,False
+1254088,2021-10-08,Mumbai Indians,Sunrisers Hyderabad,Zayed Cricket Stadium,Mumbai Indians,Mumbai Indians,0.630046999580508,0.630046999580508,True
+1254101,2021-10-08,Delhi Capitals,Royal Challengers Bengaluru,Dubai International Cricket Stadium,Delhi Capitals,Royal Challengers Bengaluru,0.6484252071365443,0.6484252071365443,False
+1254114,2021-10-10,Delhi Capitals,Chennai Super Kings,Dubai International Cricket Stadium,Delhi Capitals,Chennai Super Kings,0.5101033175734233,0.5101033175734233,False
+1254115,2021-10-11,Royal Challengers Bengaluru,Kolkata Knight Riders,Sharjah Cricket Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,0.5922278920075289,0.5922278920075289,False
+1254116,2021-10-13,Delhi Capitals,Kolkata Knight Riders,Sharjah Cricket Stadium,Delhi Capitals,Kolkata Knight Riders,0.5675882819744343,0.5675882819744343,False
+1254117,2021-10-15,Chennai Super Kings,Kolkata Knight Riders,Dubai International Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.563486401399281,0.563486401399281,True
+1304047,2022-03-26,Chennai Super Kings,Kolkata Knight Riders,Wankhede Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.4331149632204482,0.5668850367795518,True
+1304049,2022-03-27,Royal Challengers Bengaluru,Punjab Kings,Dr DY Patil Sports Academy,Punjab Kings,Punjab Kings,0.49104179023971817,0.5089582097602818,True
+1304048,2022-03-27,Mumbai Indians,Delhi Capitals,Brabourne Stadium,Delhi Capitals,Delhi Capitals,0.41991260413514647,0.5800873958648536,True
+1304050,2022-03-28,Lucknow Super Giants,Gujarat Titans,Wankhede Stadium,Gujarat Titans,Gujarat Titans,0.4516657913123852,0.5483342086876148,True
+1304051,2022-03-29,Rajasthan Royals,Sunrisers Hyderabad,Maharashtra Cricket Association Stadium,Sunrisers Hyderabad,Rajasthan Royals,0.4086556125166796,0.5913443874833204,False
+1304052,2022-03-30,Kolkata Knight Riders,Royal Challengers Bengaluru,Dr DY Patil Sports Academy,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.3762978991289319,0.6237021008710681,True
+1304053,2022-03-31,Chennai Super Kings,Lucknow Super Giants,Brabourne Stadium,Chennai Super Kings,Lucknow Super Giants,0.5013573757445758,0.5013573757445758,False
+1304054,2022-04-01,Punjab Kings,Kolkata Knight Riders,Wankhede Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.3525535222611013,0.6474464777388986,True
+1304055,2022-04-02,Rajasthan Royals,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai Indians,Rajasthan Royals,0.2951359830273196,0.7048640169726804,False
+1304056,2022-04-02,Gujarat Titans,Delhi Capitals,Maharashtra Cricket Association Stadium,Delhi Capitals,Gujarat Titans,0.4451944422662434,0.5548055577337566,False
+1304057,2022-04-03,Punjab Kings,Chennai Super Kings,Brabourne Stadium,Chennai Super Kings,Punjab Kings,0.38085253032612676,0.6191474696738732,False
+1304058,2022-04-04,Lucknow Super Giants,Sunrisers Hyderabad,Dr DY Patil Sports Academy,Sunrisers Hyderabad,Lucknow Super Giants,0.3881336599027756,0.6118663400972244,False
+1304059,2022-04-05,Rajasthan Royals,Royal Challengers Bengaluru,Wankhede Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.39784290302079445,0.6021570969792056,True
+1304060,2022-04-06,Mumbai Indians,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,Mumbai Indians,Kolkata Knight Riders,0.5082469230636472,0.5082469230636472,False
+1304061,2022-04-07,Delhi Capitals,Lucknow Super Giants,Dr DY Patil Sports Academy,Delhi Capitals,Lucknow Super Giants,0.5214442595617981,0.5214442595617981,False
+1304062,2022-04-08,Punjab Kings,Gujarat Titans,Brabourne Stadium,Gujarat Titans,Gujarat Titans,0.4783437774361604,0.5216562225638396,True
+1304063,2022-04-09,Chennai Super Kings,Sunrisers Hyderabad,Dr DY Patil Sports Academy,Sunrisers Hyderabad,Sunrisers Hyderabad,0.41855901545572544,0.5814409845442745,True
+1304064,2022-04-09,Mumbai Indians,Royal Challengers Bengaluru,Maharashtra Cricket Association Stadium,Mumbai Indians,Royal Challengers Bengaluru,0.5346005611790067,0.5346005611790067,False
+1304066,2022-04-10,Rajasthan Royals,Lucknow Super Giants,Wankhede Stadium,Lucknow Super Giants,Rajasthan Royals,0.44395986285811156,0.5560401371418884,False
+1304065,2022-04-10,Delhi Capitals,Kolkata Knight Riders,Brabourne Stadium,Kolkata Knight Riders,Delhi Capitals,0.45510473135962504,0.544895268640375,False
+1304067,2022-04-11,Gujarat Titans,Sunrisers Hyderabad,Dr DY Patil Sports Academy,Gujarat Titans,Sunrisers Hyderabad,0.5013222219885588,0.5013222219885588,False
+1304068,2022-04-12,Chennai Super Kings,Royal Challengers Bengaluru,Dr DY Patil Sports Academy,Royal Challengers Bengaluru,Chennai Super Kings,0.49419312085553896,0.505806879144461,False
+1304069,2022-04-13,Punjab Kings,Mumbai Indians,Maharashtra Cricket Association Stadium,Mumbai Indians,Punjab Kings,0.3683452539254988,0.6316547460745012,False
+1304070,2022-04-14,Gujarat Titans,Rajasthan Royals,Dr DY Patil Sports Academy,Gujarat Titans,Gujarat Titans,0.5772952039987871,0.5772952039987871,True
+1304071,2022-04-15,Kolkata Knight Riders,Sunrisers Hyderabad,Brabourne Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,0.6308704002853004,0.6308704002853004,False
+1304072,2022-04-16,Lucknow Super Giants,Mumbai Indians,Brabourne Stadium,Mumbai Indians,Lucknow Super Giants,0.2573250384147251,0.7426749615852749,False
+1304073,2022-04-16,Royal Challengers Bengaluru,Delhi Capitals,Wankhede Stadium,Delhi Capitals,Royal Challengers Bengaluru,0.43166693909875736,0.5683330609012427,False
+1304075,2022-04-17,Chennai Super Kings,Gujarat Titans,Maharashtra Cricket Association Stadium,Gujarat Titans,Gujarat Titans,0.4681202247265889,0.5318797752734111,True
+1304074,2022-04-17,Punjab Kings,Sunrisers Hyderabad,Dr DY Patil Sports Academy,Sunrisers Hyderabad,Sunrisers Hyderabad,0.4782950304079789,0.5217049695920211,True
+1304076,2022-04-18,Rajasthan Royals,Kolkata Knight Riders,Brabourne Stadium,Kolkata Knight Riders,Rajasthan Royals,0.3466560972256545,0.6533439027743455,False
+1304077,2022-04-19,Royal Challengers Bengaluru,Lucknow Super Giants,Dr DY Patil Sports Academy,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5427386040430977,0.5427386040430977,True
+1304078,2022-04-20,Punjab Kings,Delhi Capitals,Brabourne Stadium,Delhi Capitals,Delhi Capitals,0.3868764740278608,0.6131235259721393,True
+1304079,2022-04-21,Mumbai Indians,Chennai Super Kings,Dr DY Patil Sports Academy,Chennai Super Kings,Chennai Super Kings,0.356780193327248,0.643219806672752,True
+1304080,2022-04-22,Rajasthan Royals,Delhi Capitals,Wankhede Stadium,Delhi Capitals,Rajasthan Royals,0.3888720944163062,0.6111279055836938,False
+1304082,2022-04-23,Royal Challengers Bengaluru,Sunrisers Hyderabad,Brabourne Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.4950402073327201,0.50495979266728,True
+1304081,2022-04-23,Gujarat Titans,Kolkata Knight Riders,Dr DY Patil Sports Academy,Kolkata Knight Riders,Gujarat Titans,0.4232056190696123,0.5767943809303877,False
+1304083,2022-04-24,Lucknow Super Giants,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,0.2373589692922137,0.7626410307077863,False
+1304084,2022-04-25,Punjab Kings,Chennai Super Kings,Wankhede Stadium,Chennai Super Kings,Punjab Kings,0.3766286248042707,0.6233713751957293,False
+1304085,2022-04-26,Rajasthan Royals,Royal Challengers Bengaluru,Maharashtra Cricket Association Stadium,Royal Challengers Bengaluru,Rajasthan Royals,0.3951393181211328,0.6048606818788672,False
+1304086,2022-04-27,Sunrisers Hyderabad,Gujarat Titans,Wankhede Stadium,Sunrisers Hyderabad,Gujarat Titans,0.5875083241689485,0.5875083241689485,False
+1304087,2022-04-28,Kolkata Knight Riders,Delhi Capitals,Wankhede Stadium,Delhi Capitals,Delhi Capitals,0.4113707333633499,0.5886292666366502,True
+1304088,2022-04-29,Lucknow Super Giants,Punjab Kings,Maharashtra Cricket Association Stadium,Punjab Kings,Lucknow Super Giants,0.47769150061114585,0.5223084993888542,False
+1304090,2022-04-30,Rajasthan Royals,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai Indians,Mumbai Indians,0.31101527914616534,0.6889847208538347,True
+1304089,2022-04-30,Royal Challengers Bengaluru,Gujarat Titans,Brabourne Stadium,Royal Challengers Bengaluru,Gujarat Titans,0.5004379165668953,0.5004379165668953,False
+1304092,2022-05-01,Chennai Super Kings,Sunrisers Hyderabad,Maharashtra Cricket Association Stadium,Sunrisers Hyderabad,Chennai Super Kings,0.44384771685155494,0.5561522831484451,False
+1304091,2022-05-01,Lucknow Super Giants,Delhi Capitals,Wankhede Stadium,Delhi Capitals,Lucknow Super Giants,0.4781948016682093,0.5218051983317906,False
+1304093,2022-05-02,Rajasthan Royals,Kolkata Knight Riders,Wankhede Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.32936351114337864,0.6706364888566214,True
+1304094,2022-05-03,Gujarat Titans,Punjab Kings,Dr DY Patil Sports Academy,Punjab Kings,Punjab Kings,0.47599699628339504,0.524003003716605,True
+1304095,2022-05-04,Royal Challengers Bengaluru,Chennai Super Kings,Maharashtra Cricket Association Stadium,Chennai Super Kings,Royal Challengers Bengaluru,0.4394124088860945,0.5605875911139055,False
+1304096,2022-05-05,Delhi Capitals,Sunrisers Hyderabad,Brabourne Stadium,Sunrisers Hyderabad,Delhi Capitals,0.45260720125805654,0.5473927987419435,False
+1304097,2022-05-06,Mumbai Indians,Gujarat Titans,Brabourne Stadium,Gujarat Titans,Mumbai Indians,0.4348515865978843,0.5651484134021156,False
+1304099,2022-05-07,Lucknow Super Giants,Kolkata Knight Riders,Maharashtra Cricket Association Stadium,Kolkata Knight Riders,Lucknow Super Giants,0.41246732717964174,0.5875326728203583,False
+1304098,2022-05-07,Punjab Kings,Rajasthan Royals,Wankhede Stadium,Rajasthan Royals,Rajasthan Royals,0.43252453243128686,0.5674754675687131,True
+1304100,2022-05-08,Royal Challengers Bengaluru,Sunrisers Hyderabad,Wankhede Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,0.43667469520002783,0.5633253047999722,False
+1304101,2022-05-08,Chennai Super Kings,Delhi Capitals,Dr DY Patil Sports Academy,Delhi Capitals,Chennai Super Kings,0.42576732112187454,0.5742326788781255,False
+1304102,2022-05-09,Kolkata Knight Riders,Mumbai Indians,Dr DY Patil Sports Academy,Mumbai Indians,Kolkata Knight Riders,0.41970079498235974,0.5802992050176403,False
+1304103,2022-05-10,Gujarat Titans,Lucknow Super Giants,Maharashtra Cricket Association Stadium,Lucknow Super Giants,Gujarat Titans,0.4321668683838295,0.5678331316161704,False
+1304104,2022-05-11,Rajasthan Royals,Delhi Capitals,Dr DY Patil Sports Academy,Delhi Capitals,Delhi Capitals,0.4119945987634575,0.5880054012365425,True
+1304105,2022-05-12,Chennai Super Kings,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.2896663099643905,0.7103336900356094,True
+1304106,2022-05-13,Punjab Kings,Royal Challengers Bengaluru,Brabourne Stadium,Royal Challengers Bengaluru,Punjab Kings,0.43075248052748377,0.5692475194725162,False
+1304107,2022-05-14,Kolkata Knight Riders,Sunrisers Hyderabad,Maharashtra Cricket Association Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,0.37106519011873373,0.6289348098812663,False
+1304108,2022-05-15,Chennai Super Kings,Gujarat Titans,Wankhede Stadium,Gujarat Titans,Gujarat Titans,0.48819089243654323,0.5118091075634568,True
+1304109,2022-05-15,Rajasthan Royals,Lucknow Super Giants,Brabourne Stadium,Lucknow Super Giants,Rajasthan Royals,0.4068038439954381,0.5931961560045619,False
+1304110,2022-05-16,Delhi Capitals,Punjab Kings,Dr DY Patil Sports Academy,Delhi Capitals,Delhi Capitals,0.5198886419747544,0.5198886419747544,True
+1304111,2022-05-17,Sunrisers Hyderabad,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Sunrisers Hyderabad,0.2501199981490624,0.7498800018509376,False
+1304112,2022-05-18,Lucknow Super Giants,Kolkata Knight Riders,Dr DY Patil Sports Academy,Kolkata Knight Riders,Lucknow Super Giants,0.45385173813163077,0.5461482618683693,False
+1304113,2022-05-19,Gujarat Titans,Royal Challengers Bengaluru,Wankhede Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.38352523529502797,0.616474764704972,True
+1304114,2022-05-20,Chennai Super Kings,Rajasthan Royals,Brabourne Stadium,Chennai Super Kings,Rajasthan Royals,0.5276296864558675,0.5276296864558675,False
+1304115,2022-05-21,Delhi Capitals,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.3056596478652985,0.6943403521347016,True
+1304116,2022-05-22,Sunrisers Hyderabad,Punjab Kings,Wankhede Stadium,Punjab Kings,Punjab Kings,0.42165583932103373,0.5783441606789663,True
+1312197,2022-05-24,Rajasthan Royals,Gujarat Titans,Eden Gardens,Gujarat Titans,Gujarat Titans,0.45188861412197695,0.5481113858780231,True
+1312198,2022-05-25,Royal Challengers Bengaluru,Lucknow Super Giants,Eden Gardens,Lucknow Super Giants,Royal Challengers Bengaluru,0.4708855381076421,0.5291144618923579,False
+1312199,2022-05-27,Royal Challengers Bengaluru,Rajasthan Royals,Narendra Modi Stadium,Rajasthan Royals,Rajasthan Royals,0.4795815682205552,0.5204184317794448,True
+1312200,2022-05-29,Rajasthan Royals,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.2243447181966506,0.7756552818033494,True
+1359475,2023-03-31,Chennai Super Kings,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.2931513154561555,0.7068486845438444,True
+1359476,2023-04-01,Punjab Kings,Kolkata Knight Riders,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Punjab Kings,0.5489020017592734,0.5489020017592734,True
+1359477,2023-04-01,Lucknow Super Giants,Delhi Capitals,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.596490792020915,0.596490792020915,True
+1359478,2023-04-02,Rajasthan Royals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Rajasthan Royals,0.32576501995851964,0.6742349800414804,False
+1359479,2023-04-02,Mumbai Indians,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.26468697185934315,0.7353130281406568,True
+1359480,2023-04-03,Chennai Super Kings,Lucknow Super Giants,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.5416641811453048,0.5416641811453048,True
+1359481,2023-04-04,Delhi Capitals,Gujarat Titans,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,0.6019254258595533,0.6019254258595533,False
+1359482,2023-04-05,Punjab Kings,Rajasthan Royals,Barsapara Cricket Stadium,Rajasthan Royals,Punjab Kings,0.27122701976504443,0.7287729802349556,False
+1359483,2023-04-06,Kolkata Knight Riders,Royal Challengers Bengaluru,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.5560327903999089,0.5560327903999089,True
+1359484,2023-04-07,Sunrisers Hyderabad,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.28043068910010055,0.7195693108998995,True
+1359485,2023-04-08,Rajasthan Royals,Delhi Capitals,Barsapara Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.6017158929673839,0.6017158929673839,True
+1359486,2023-04-08,Mumbai Indians,Chennai Super Kings,Wankhede Stadium,Mumbai Indians,Chennai Super Kings,0.5641519711194265,0.5641519711194265,False
+1359487,2023-04-09,Gujarat Titans,Kolkata Knight Riders,Narendra Modi Stadium,Gujarat Titans,Kolkata Knight Riders,0.6483094932512502,0.6483094932512502,False
+1359488,2023-04-09,Punjab Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.2659703480450362,0.7340296519549638,True
+1359489,2023-04-10,Royal Challengers Bengaluru,Lucknow Super Giants,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Lucknow Super Giants,0.6761481282747661,0.6761481282747661,False
+1359490,2023-04-11,Delhi Capitals,Mumbai Indians,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,0.5708039868569571,0.5708039868569571,False
+1359491,2023-04-12,Rajasthan Royals,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Rajasthan Royals,0.34857846708516393,0.6514215329148361,False
+1359492,2023-04-13,Punjab Kings,Gujarat Titans,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Gujarat Titans,0.5677246624970763,0.5677246624970763,False
+1359493,2023-04-14,Sunrisers Hyderabad,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Sunrisers Hyderabad,0.34325134394148193,0.6567486560585181,False
+1359495,2023-04-15,Lucknow Super Giants,Punjab Kings,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,0.5529610010868545,0.5529610010868545,False
+1359494,2023-04-15,Royal Challengers Bengaluru,Delhi Capitals,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5074759258207561,0.5074759258207561,True
+1359496,2023-04-16,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.28936549837182224,0.7106345016281778,True
+1359497,2023-04-16,Gujarat Titans,Rajasthan Royals,Narendra Modi Stadium,Gujarat Titans,Rajasthan Royals,0.7004430068601478,0.7004430068601478,False
+1359498,2023-04-17,Chennai Super Kings,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Chennai Super Kings,0.27987377940148533,0.7201262205985146,False
+1359499,2023-04-18,Mumbai Indians,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Mumbai Indians,0.29969762934795635,0.7003023706520437,False
+1359500,2023-04-19,Lucknow Super Giants,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,0.3668083857621158,0.6331916142378842,False
+1359502,2023-04-20,Kolkata Knight Riders,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Delhi Capitals,0.26547199227658236,0.7345280077234176,True
+1359501,2023-04-20,Royal Challengers Bengaluru,Punjab Kings,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Royal Challengers Bengaluru,0.22223153228858464,0.7777684677114154,False
+1359503,2023-04-21,Sunrisers Hyderabad,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.34335034972331774,0.6566496502766823,True
+1359504,2023-04-22,Gujarat Titans,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Gujarat Titans,0.38445299153376317,0.6155470084662369,False
+1359505,2023-04-22,Punjab Kings,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Punjab Kings,0.305265427650227,0.694734572349773,False
+1359507,2023-04-23,Chennai Super Kings,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,0.3256886700358353,0.6743113299641648,False
+1359506,2023-04-23,Royal Challengers Bengaluru,Rajasthan Royals,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5620516335926118,0.5620516335926118,True
+1359508,2023-04-24,Delhi Capitals,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Delhi Capitals,0.2593103708148419,0.7406896291851581,False
+1359509,2023-04-25,Gujarat Titans,Mumbai Indians,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6420181827287972,0.6420181827287972,True
+1359510,2023-04-26,Kolkata Knight Riders,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,0.2793376401352795,0.7206623598647205,False
+1359511,2023-04-27,Rajasthan Royals,Chennai Super Kings,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.6245537793463921,0.6245537793463921,True
+1359512,2023-04-28,Lucknow Super Giants,Punjab Kings,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Lucknow Super Giants,0.35421469378749987,0.6457853062125001,False
+1359514,2023-04-29,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,0.26571717038718273,0.7342828296128172,False
+1359513,2023-04-29,Kolkata Knight Riders,Gujarat Titans,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,0.5293469609970244,0.5293469609970244,False
+1359516,2023-04-30,Rajasthan Royals,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.29558567015420106,0.704414329845799,True
+1359515,2023-04-30,Chennai Super Kings,Punjab Kings,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,0.5515399970094388,0.5515399970094388,False
+1359517,2023-05-01,Royal Challengers Bengaluru,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Royal Challengers Bengaluru,0.33561046125822325,0.6643895387417768,False
+1359518,2023-05-02,Delhi Capitals,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,0.2712089460476851,0.7287910539523149,False
+1359520,2023-05-03,Punjab Kings,Mumbai Indians,Punjab Cricket Association IS Bindra Stadium,Punjab Kings,Mumbai Indians,0.5827461851584019,0.5827461851584019,False
+1359521,2023-05-04,Kolkata Knight Riders,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,0.2807538914380299,0.7192461085619701,False
+1359522,2023-05-05,Rajasthan Royals,Gujarat Titans,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,0.5074827175816845,0.5074827175816845,False
+1359523,2023-05-06,Mumbai Indians,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.2836918288643976,0.7163081711356024,True
+1359524,2023-05-06,Royal Challengers Bengaluru,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Delhi Capitals,0.3003870212150723,0.6996129787849277,True
+1359525,2023-05-07,Gujarat Titans,Lucknow Super Giants,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6744315193026105,0.6744315193026105,True
+1359526,2023-05-07,Rajasthan Royals,Sunrisers Hyderabad,Sawai Mansingh Stadium,Rajasthan Royals,Sunrisers Hyderabad,0.5478277313448661,0.5478277313448661,False
+1359527,2023-05-08,Punjab Kings,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.2947477520366317,0.7052522479633683,True
+1359528,2023-05-09,Royal Challengers Bengaluru,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.3010938846067684,0.6989061153932317,True
+1359529,2023-05-10,Chennai Super Kings,Delhi Capitals,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.5702399148496983,0.5702399148496983,True
+1359530,2023-05-11,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,0.5359706314304324,0.5359706314304324,False
+1359531,2023-05-12,Mumbai Indians,Gujarat Titans,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.6046158366697656,0.6046158366697656,True
+1359532,2023-05-13,Sunrisers Hyderabad,Lucknow Super Giants,Rajiv Gandhi International Stadium,Lucknow Super Giants,Lucknow Super Giants,0.477719693891479,0.522280306108521,True
+1359533,2023-05-13,Punjab Kings,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Punjab Kings,0.24733195569829763,0.7526680443017024,False
+1359535,2023-05-14,Chennai Super Kings,Kolkata Knight Riders,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,0.546828559703197,0.546828559703197,False
+1359534,2023-05-14,Royal Challengers Bengaluru,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,0.3478441831316031,0.652155816868397,False
+1359536,2023-05-15,Gujarat Titans,Sunrisers Hyderabad,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6780396721352924,0.6780396721352924,True
+1359537,2023-05-16,Lucknow Super Giants,Mumbai Indians,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.6781201927929367,0.6781201927929367,True
+1359538,2023-05-17,Delhi Capitals,Punjab Kings,Himachal Pradesh Cricket Association Stadium,Punjab Kings,Delhi Capitals,0.49689698817413186,0.5031030118258681,False
+1359539,2023-05-18,Sunrisers Hyderabad,Royal Challengers Bengaluru,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Royal Challengers Bengaluru,0.5085596547334046,0.5085596547334046,False
+1359540,2023-05-19,Punjab Kings,Rajasthan Royals,Himachal Pradesh Cricket Association Stadium,Rajasthan Royals,Rajasthan Royals,0.4044593426268934,0.5955406573731066,True
+1359542,2023-05-20,Lucknow Super Giants,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,0.4265294213122542,0.5734705786877459,False
+1359541,2023-05-20,Chennai Super Kings,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Chennai Super Kings,0.31067436355927186,0.6893256364407281,False
+1359543,2023-05-21,Sunrisers Hyderabad,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.2893639870765827,0.7106360129234173,True
+1359544,2023-05-21,Royal Challengers Bengaluru,Gujarat Titans,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,0.6004874532926064,0.6004874532926064,False
+1370350,2023-05-23,Chennai Super Kings,Gujarat Titans,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.5735306873887742,0.5735306873887742,True
+1370351,2023-05-24,Mumbai Indians,Lucknow Super Giants,MA Chidambaram Stadium,Lucknow Super Giants,Mumbai Indians,0.4233500030116285,0.5766499969883715,False
+1370352,2023-05-26,Gujarat Titans,Mumbai Indians,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6565227732178905,0.6565227732178905,True
+1370353,2023-05-29,Gujarat Titans,Chennai Super Kings,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,0.6265077509922837,0.6265077509922837,False
+1422119,2024-03-22,Royal Challengers Bengaluru,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.4289805516667221,0.5710194483332779,True
+1422121,2024-03-23,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.5747547070382696,0.5747547070382696,True
+1422120,2024-03-23,Delhi Capitals,Punjab Kings,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Punjab Kings,0.4011461309022549,0.5988538690977451,True
+1422122,2024-03-24,Rajasthan Royals,Lucknow Super Giants,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.5091245029991691,0.5091245029991691,True
+1422123,2024-03-24,Gujarat Titans,Mumbai Indians,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6065612179761376,0.6065612179761376,True
+1422124,2024-03-25,Punjab Kings,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.3675072962772047,0.6324927037227953,True
+1422125,2024-03-26,Chennai Super Kings,Gujarat Titans,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.5468681203579544,0.5468681203579544,True
+1422126,2024-03-27,Sunrisers Hyderabad,Mumbai Indians,Rajiv Gandhi International Stadium,Mumbai Indians,Sunrisers Hyderabad,0.4426551760713537,0.5573448239286463,False
+1422127,2024-03-28,Rajasthan Royals,Delhi Capitals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.5070306774220227,0.5070306774220227,True
+1422128,2024-03-29,Royal Challengers Bengaluru,Kolkata Knight Riders,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Kolkata Knight Riders,0.5795934713652888,0.5795934713652888,False
+1422129,2024-03-30,Lucknow Super Giants,Punjab Kings,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.6341333173557573,0.6341333173557573,True
+1422131,2024-03-31,Delhi Capitals,Chennai Super Kings,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Chennai Super Kings,Delhi Capitals,0.49043686929609875,0.5095631307039012,False
+1422130,2024-03-31,Sunrisers Hyderabad,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.3321119470616684,0.6678880529383315,True
+1422132,2024-04-01,Mumbai Indians,Rajasthan Royals,Wankhede Stadium,Mumbai Indians,Rajasthan Royals,0.591414603528412,0.591414603528412,False
+1422133,2024-04-02,Lucknow Super Giants,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Lucknow Super Giants,0.3719084509520274,0.6280915490479726,False
+1422134,2024-04-03,Kolkata Knight Riders,Delhi Capitals,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Kolkata Knight Riders,Kolkata Knight Riders,0.5325053117181967,0.5325053117181967,True
+1422135,2024-04-04,Gujarat Titans,Punjab Kings,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,0.6078914522338686,0.6078914522338686,False
+1422136,2024-04-05,Chennai Super Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Chennai Super Kings,Sunrisers Hyderabad,0.5940591594659774,0.5940591594659774,False
+1422137,2024-04-06,Royal Challengers Bengaluru,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.4381205762878686,0.5618794237121314,True
+1422138,2024-04-07,Mumbai Indians,Delhi Capitals,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.5312946941326286,0.5312946941326286,True
+1422139,2024-04-07,Lucknow Super Giants,Gujarat Titans,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.5061280402423718,0.5061280402423718,True
+1426260,2024-04-08,Kolkata Knight Riders,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.4094053209082081,0.590594679091792,True
+1426261,2024-04-09,Sunrisers Hyderabad,Punjab Kings,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Sunrisers Hyderabad,0.38817380589447675,0.6118261941055232,False
+1426262,2024-04-10,Rajasthan Royals,Gujarat Titans,Sawai Mansingh Stadium,Rajasthan Royals,Gujarat Titans,0.5085436442665127,0.5085436442665127,False
+1426263,2024-04-11,Royal Challengers Bengaluru,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.42018414064539555,0.5798158593546044,True
+1426264,2024-04-12,Lucknow Super Giants,Delhi Capitals,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,0.577685473074859,0.577685473074859,False
+1426265,2024-04-13,Punjab Kings,Rajasthan Royals,Maharaja Yadavindra Singh International Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.498965635129183,0.501034364870817,True
+1426266,2024-04-14,Lucknow Super Giants,Kolkata Knight Riders,Eden Gardens,Lucknow Super Giants,Kolkata Knight Riders,0.5246247752413136,0.5246247752413136,False
+1426267,2024-04-14,Chennai Super Kings,Mumbai Indians,Wankhede Stadium,Chennai Super Kings,Chennai Super Kings,0.5313381404183141,0.5313381404183141,True
+1426268,2024-04-15,Sunrisers Hyderabad,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,0.34190767874163774,0.6580923212583623,False
+1426269,2024-04-16,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,Kolkata Knight Riders,Rajasthan Royals,0.5709249156393911,0.5709249156393911,False
+1426270,2024-04-17,Gujarat Titans,Delhi Capitals,Narendra Modi Stadium,Gujarat Titans,Delhi Capitals,0.6369578009353802,0.6369578009353802,False
+1426271,2024-04-18,Mumbai Indians,Punjab Kings,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Mumbai Indians,0.39378682799445414,0.6062131720055459,False
+1426272,2024-04-19,Chennai Super Kings,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.43249911209421826,0.5675008879057817,True
+1426273,2024-04-20,Sunrisers Hyderabad,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Sunrisers Hyderabad,0.4054625215340723,0.5945374784659276,False
+1426275,2024-04-21,Punjab Kings,Gujarat Titans,Maharaja Yadavindra Singh International Cricket Stadium,Gujarat Titans,Gujarat Titans,0.49528570368843944,0.5047142963115605,True
+1426274,2024-04-21,Kolkata Knight Riders,Royal Challengers Bengaluru,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.5345955306870649,0.5345955306870649,True
+1426276,2024-04-22,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.4694318323636182,0.5305681676363818,True
+1426277,2024-04-23,Chennai Super Kings,Lucknow Super Giants,MA Chidambaram Stadium,Chennai Super Kings,Lucknow Super Giants,0.5578060511589314,0.5578060511589314,False
+1426278,2024-04-24,Delhi Capitals,Gujarat Titans,Arun Jaitley Stadium,Gujarat Titans,Delhi Capitals,0.48584371913918706,0.5141562808608129,False
+1426279,2024-04-25,Royal Challengers Bengaluru,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5183460163696273,0.5183460163696273,True
+1426280,2024-04-26,Kolkata Knight Riders,Punjab Kings,Eden Gardens,Kolkata Knight Riders,Punjab Kings,0.5211681406180758,0.5211681406180758,False
+1426282,2024-04-27,Lucknow Super Giants,Rajasthan Royals,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Rajasthan Royals,0.5951506234048166,0.5951506234048166,False
+1426281,2024-04-27,Delhi Capitals,Mumbai Indians,Arun Jaitley Stadium,Delhi Capitals,Delhi Capitals,0.5556270400177161,0.5556270400177161,True
+1426284,2024-04-28,Chennai Super Kings,Sunrisers Hyderabad,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.6323414367735216,0.6323414367735216,True
+1426283,2024-04-28,Gujarat Titans,Royal Challengers Bengaluru,Narendra Modi Stadium,Gujarat Titans,Royal Challengers Bengaluru,0.6807920734652076,0.6807920734652076,False
+1426285,2024-04-29,Delhi Capitals,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.4561228012466438,0.5438771987533562,True
+1426286,2024-04-30,Mumbai Indians,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.440909095585124,0.559090904414876,True
+1426287,2024-05-01,Chennai Super Kings,Punjab Kings,MA Chidambaram Stadium,Chennai Super Kings,Punjab Kings,0.6297241338719297,0.6297241338719297,False
+1426288,2024-05-02,Sunrisers Hyderabad,Rajasthan Royals,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.5316881836497594,0.5316881836497594,True
+1426289,2024-05-03,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Kolkata Knight Riders,0.4031278320214946,0.5968721679785054,False
+1426290,2024-05-04,Gujarat Titans,Royal Challengers Bengaluru,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.4780423472880263,0.5219576527119737,True
+1426292,2024-05-05,Kolkata Knight Riders,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Kolkata Knight Riders,0.39109805367011324,0.6089019463298868,False
+1426291,2024-05-05,Chennai Super Kings,Punjab Kings,Himachal Pradesh Cricket Association Stadium,Chennai Super Kings,Chennai Super Kings,0.5335027966655823,0.5335027966655823,True
+1426293,2024-05-06,Sunrisers Hyderabad,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.3568496986667632,0.6431503013332368,True
+1426294,2024-05-07,Delhi Capitals,Rajasthan Royals,Arun Jaitley Stadium,Rajasthan Royals,Delhi Capitals,0.4979475159631114,0.5020524840368886,False
+1426295,2024-05-08,Lucknow Super Giants,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.42287913390481235,0.5771208660951876,True
+1426296,2024-05-09,Royal Challengers Bengaluru,Punjab Kings,Himachal Pradesh Cricket Association Stadium,Punjab Kings,Royal Challengers Bengaluru,0.4787951753200763,0.5212048246799237,False
+1426297,2024-05-10,Gujarat Titans,Chennai Super Kings,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.5557093090486932,0.5557093090486932,True
+1426298,2024-05-11,Kolkata Knight Riders,Mumbai Indians,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.5841247035478911,0.5841247035478911,True
+1426299,2024-05-12,Rajasthan Royals,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.4533416931841165,0.5466583068158835,True
+1426300,2024-05-12,Royal Challengers Bengaluru,Delhi Capitals,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.6015026851600421,0.6015026851600421,True
+1426302,2024-05-14,Delhi Capitals,Lucknow Super Giants,Arun Jaitley Stadium,Lucknow Super Giants,Delhi Capitals,0.4838258566958376,0.5161741433041624,False
+1426303,2024-05-15,Rajasthan Royals,Punjab Kings,Barsapara Cricket Stadium,Rajasthan Royals,Punjab Kings,0.6139331643846306,0.6139331643846306,False
+1426305,2024-05-17,Lucknow Super Giants,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Lucknow Super Giants,0.412208012285405,0.587791987714595,False
+1426306,2024-05-18,Royal Challengers Bengaluru,Chennai Super Kings,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5702565705834319,0.5702565705834319,True
+1426307,2024-05-19,Punjab Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.4465753982646944,0.5534246017353056,True
+1426309,2024-05-21,Sunrisers Hyderabad,Kolkata Knight Riders,Narendra Modi Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,0.5512213808927248,0.5512213808927248,False
+1426310,2024-05-22,Royal Challengers Bengaluru,Rajasthan Royals,Narendra Modi Stadium,Rajasthan Royals,Rajasthan Royals,0.37883032739173816,0.6211696726082618,True
+1426311,2024-05-24,Sunrisers Hyderabad,Rajasthan Royals,MA Chidambaram Stadium,Rajasthan Royals,Sunrisers Hyderabad,0.4504209522455871,0.5495790477544129,False
+1426312,2024-05-26,Sunrisers Hyderabad,Kolkata Knight Riders,MA Chidambaram Stadium,Sunrisers Hyderabad,Kolkata Knight Riders,0.5413176680127435,0.5413176680127435,False
+1473438,2025-03-22,Kolkata Knight Riders,Royal Challengers Bengaluru,Eden Gardens,Kolkata Knight Riders,Royal Challengers Bengaluru,0.640436385922346,0.640436385922346,False
+1473439,2025-03-23,Sunrisers Hyderabad,Rajasthan Royals,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.5033606007923859,0.5033606007923859,True
+1473440,2025-03-23,Mumbai Indians,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Chennai Super Kings,0.33676882343754483,0.6632311765624552,True
+1473441,2025-03-24,Lucknow Super Giants,Delhi Capitals,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Delhi Capitals,Delhi Capitals,0.4567102081065344,0.5432897918934656,True
+1473442,2025-03-25,Punjab Kings,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Punjab Kings,0.4083601152797659,0.5916398847202341,False
+1473443,2025-03-26,Rajasthan Royals,Kolkata Knight Riders,Barsapara Cricket Stadium,Rajasthan Royals,Kolkata Knight Riders,0.5878364780892334,0.5878364780892334,False
+1473444,2025-03-27,Sunrisers Hyderabad,Lucknow Super Giants,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Lucknow Super Giants,0.5436679484348889,0.5436679484348889,False
+1473445,2025-03-28,Royal Challengers Bengaluru,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Royal Challengers Bengaluru,0.4079315719066565,0.5920684280933435,False
+1473446,2025-03-29,Gujarat Titans,Mumbai Indians,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.546939403867767,0.546939403867767,True
+1473448,2025-03-30,Rajasthan Royals,Chennai Super Kings,Barsapara Cricket Stadium,Rajasthan Royals,Rajasthan Royals,0.5587807406196531,0.5587807406196531,True
+1473447,2025-03-30,Sunrisers Hyderabad,Delhi Capitals,Dr. Y.S. Rajasekhara Reddy ACA-VDCA Cricket Stadium,Delhi Capitals,Delhi Capitals,0.4155854539462087,0.5844145460537913,True
+1473449,2025-03-31,Kolkata Knight Riders,Mumbai Indians,Wankhede Stadium,Kolkata Knight Riders,Mumbai Indians,0.5027259752256169,0.5027259752256169,False
+1473450,2025-04-01,Lucknow Super Giants,Punjab Kings,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Punjab Kings,0.5646304544570687,0.5646304544570687,False
+1473451,2025-04-02,Royal Challengers Bengaluru,Gujarat Titans,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Gujarat Titans,0.6536313664795825,0.6536313664795825,False
+1473452,2025-04-03,Kolkata Knight Riders,Sunrisers Hyderabad,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.6448678760891565,0.6448678760891565,True
+1473453,2025-04-04,Lucknow Super Giants,Mumbai Indians,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.6097501858136585,0.6097501858136585,True
+1473454,2025-04-05,Delhi Capitals,Chennai Super Kings,MA Chidambaram Stadium,Chennai Super Kings,Delhi Capitals,0.3804128514355572,0.6195871485644429,False
+1473455,2025-04-05,Rajasthan Royals,Punjab Kings,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Rajasthan Royals,0.35673590486451395,0.643264095135486,False
+1473457,2025-04-06,Sunrisers Hyderabad,Gujarat Titans,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Gujarat Titans,0.5333366611470111,0.5333366611470111,False
+1473458,2025-04-07,Royal Challengers Bengaluru,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Royal Challengers Bengaluru,0.4713164087608186,0.5286835912391814,False
+1473456,2025-04-08,Lucknow Super Giants,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Lucknow Super Giants,0.43795356260772783,0.5620464373922722,False
+1473459,2025-04-08,Punjab Kings,Chennai Super Kings,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Punjab Kings,0.5438400765619531,0.5438400765619531,True
+1473460,2025-04-09,Gujarat Titans,Rajasthan Royals,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6542109369190543,0.6542109369190543,True
+1473461,2025-04-10,Royal Challengers Bengaluru,Delhi Capitals,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Delhi Capitals,0.6352582226721843,0.6352582226721843,False
+1473462,2025-04-11,Chennai Super Kings,Kolkata Knight Riders,MA Chidambaram Stadium,Chennai Super Kings,Kolkata Knight Riders,0.5093457971604677,0.5093457971604677,False
+1473463,2025-04-12,Gujarat Titans,Lucknow Super Giants,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Lucknow Super Giants,0.49606626580455604,0.503933734195444,True
+1473464,2025-04-12,Punjab Kings,Sunrisers Hyderabad,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Sunrisers Hyderabad,0.38864294954009804,0.611357050459902,True
+1473465,2025-04-13,Rajasthan Royals,Royal Challengers Bengaluru,Sawai Mansingh Stadium,Rajasthan Royals,Royal Challengers Bengaluru,0.5282101852199977,0.5282101852199977,False
+1473466,2025-04-13,Mumbai Indians,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Mumbai Indians,0.39864725394000156,0.6013527460599984,False
+1473467,2025-04-14,Lucknow Super Giants,Chennai Super Kings,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Chennai Super Kings,Chennai Super Kings,0.49218344179798484,0.5078165582020151,True
+1473468,2025-04-15,Punjab Kings,Kolkata Knight Riders,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Punjab Kings,0.565973995822956,0.565973995822956,True
+1473470,2025-04-17,Sunrisers Hyderabad,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.42736823895595677,0.5726317610440432,True
+1473471,2025-04-18,Royal Challengers Bengaluru,Punjab Kings,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Punjab Kings,0.6379806432534995,0.6379806432534995,False
+1473473,2025-04-19,Lucknow Super Giants,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Lucknow Super Giants,0.41474534237961375,0.5852546576203863,False
+1473472,2025-04-19,Delhi Capitals,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.3940049029417073,0.6059950970582927,True
+1473474,2025-04-20,Punjab Kings,Royal Challengers Bengaluru,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,0.5123077354608868,0.5123077354608868,False
+1473475,2025-04-20,Chennai Super Kings,Mumbai Indians,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.4277001679112766,0.5722998320887234,True
+1473476,2025-04-21,Gujarat Titans,Kolkata Knight Riders,Eden Gardens,Kolkata Knight Riders,Gujarat Titans,0.38013150858447764,0.6198684914155224,False
+1473477,2025-04-22,Lucknow Super Giants,Delhi Capitals,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Delhi Capitals,0.557474886596369,0.557474886596369,False
+1473478,2025-04-23,Sunrisers Hyderabad,Mumbai Indians,Rajiv Gandhi International Stadium,Sunrisers Hyderabad,Mumbai Indians,0.5832395580013795,0.5832395580013795,False
+1473479,2025-04-24,Royal Challengers Bengaluru,Rajasthan Royals,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5477930778064594,0.5477930778064594,True
+1473480,2025-04-25,Chennai Super Kings,Sunrisers Hyderabad,MA Chidambaram Stadium,Chennai Super Kings,Sunrisers Hyderabad,0.5013422751296961,0.5013422751296961,False
+1473483,2025-04-27,Delhi Capitals,Royal Challengers Bengaluru,Arun Jaitley Stadium,Delhi Capitals,Royal Challengers Bengaluru,0.5739169511500208,0.5739169511500208,False
+1473482,2025-04-27,Mumbai Indians,Lucknow Super Giants,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.5495880659499555,0.5495880659499555,True
+1473484,2025-04-28,Gujarat Titans,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Rajasthan Royals,0.3599011636197352,0.6400988363802649,True
+1473485,2025-04-29,Kolkata Knight Riders,Delhi Capitals,Arun Jaitley Stadium,Delhi Capitals,Kolkata Knight Riders,0.49004596733130446,0.5099540326686955,False
+1473486,2025-04-30,Chennai Super Kings,Punjab Kings,MA Chidambaram Stadium,Punjab Kings,Punjab Kings,0.4973455413719407,0.5026544586280592,True
+1473487,2025-05-01,Mumbai Indians,Rajasthan Royals,Sawai Mansingh Stadium,Mumbai Indians,Mumbai Indians,0.5303637615383905,0.5303637615383905,True
+1473488,2025-05-02,Gujarat Titans,Sunrisers Hyderabad,Narendra Modi Stadium,Gujarat Titans,Gujarat Titans,0.6627601305879293,0.6627601305879293,True
+1473489,2025-05-03,Royal Challengers Bengaluru,Chennai Super Kings,M Chinnaswamy Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.5816042638771916,0.5816042638771916,True
+1473491,2025-05-04,Punjab Kings,Lucknow Super Giants,Himachal Pradesh Cricket Association Stadium,Lucknow Super Giants,Punjab Kings,0.40929934482755437,0.5907006551724456,False
+1473490,2025-05-04,Kolkata Knight Riders,Rajasthan Royals,Eden Gardens,Kolkata Knight Riders,Kolkata Knight Riders,0.6010408209177571,0.6010408209177571,True
+1473493,2025-05-06,Mumbai Indians,Gujarat Titans,Wankhede Stadium,Mumbai Indians,Gujarat Titans,0.6112155918987398,0.6112155918987398,False
+1473494,2025-05-07,Kolkata Knight Riders,Chennai Super Kings,Eden Gardens,Kolkata Knight Riders,Chennai Super Kings,0.572234020354442,0.572234020354442,False
+1473498,2025-05-18,Delhi Capitals,Gujarat Titans,Arun Jaitley Stadium,Delhi Capitals,Gujarat Titans,0.5904890345659658,0.5904890345659658,False
+1473497,2025-05-18,Punjab Kings,Rajasthan Royals,Sawai Mansingh Stadium,Rajasthan Royals,Punjab Kings,0.4893811600557475,0.5106188399442525,False
+1473499,2025-05-19,Lucknow Super Giants,Sunrisers Hyderabad,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Lucknow Super Giants,Sunrisers Hyderabad,0.5948349782212439,0.5948349782212439,False
+1473500,2025-05-20,Chennai Super Kings,Rajasthan Royals,Arun Jaitley Stadium,Rajasthan Royals,Rajasthan Royals,0.37983104297157916,0.6201689570284208,True
+1473501,2025-05-21,Mumbai Indians,Delhi Capitals,Wankhede Stadium,Mumbai Indians,Mumbai Indians,0.5898938329613825,0.5898938329613825,True
+1473502,2025-05-22,Lucknow Super Giants,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Lucknow Super Giants,0.4809112443939677,0.5190887556060323,False
+1473503,2025-05-23,Sunrisers Hyderabad,Royal Challengers Bengaluru,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Royal Challengers Bengaluru,Sunrisers Hyderabad,0.4535956179446706,0.5464043820553294,False
+1485779,2025-05-24,Punjab Kings,Delhi Capitals,Sawai Mansingh Stadium,Delhi Capitals,Delhi Capitals,0.42446966441522554,0.5755303355847745,True
+1473505,2025-05-25,Sunrisers Hyderabad,Kolkata Knight Riders,Arun Jaitley Stadium,Kolkata Knight Riders,Sunrisers Hyderabad,0.35624362486513467,0.6437563751348654,False
+1473504,2025-05-25,Chennai Super Kings,Gujarat Titans,Narendra Modi Stadium,Gujarat Titans,Chennai Super Kings,0.35865441347813953,0.6413455865218605,False
+1473506,2025-05-26,Mumbai Indians,Punjab Kings,Sawai Mansingh Stadium,Mumbai Indians,Punjab Kings,0.5540797814516552,0.5540797814516552,False
+1473507,2025-05-27,Lucknow Super Giants,Royal Challengers Bengaluru,Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.4977924187830135,0.5022075812169865,True
+1473508,2025-05-29,Punjab Kings,Royal Challengers Bengaluru,Maharaja Yadavindra Singh International Cricket Stadium,Punjab Kings,Royal Challengers Bengaluru,0.6202297652444759,0.6202297652444759,False
+1473509,2025-05-30,Mumbai Indians,Gujarat Titans,Maharaja Yadavindra Singh International Cricket Stadium,Gujarat Titans,Mumbai Indians,0.40034558059706793,0.5996544194029321,False
+1473510,2025-06-01,Mumbai Indians,Punjab Kings,Narendra Modi Stadium,Mumbai Indians,Punjab Kings,0.5582759336927068,0.5582759336927068,False
+1473511,2025-06-03,Royal Challengers Bengaluru,Punjab Kings,Narendra Modi Stadium,Royal Challengers Bengaluru,Royal Challengers Bengaluru,0.531696483042551,0.531696483042551,True
