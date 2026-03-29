@@ -12,13 +12,24 @@ def format_prediction(pred):
     abbrev = config.TEAM_ABBREV
     winner_abbr = abbrev.get(winner, winner)
     loser_abbr = abbrev.get(loser, loser)
+    t1_abbr = abbrev.get(pred["team1"], pred["team1"])
+    t2_abbr = abbrev.get(pred["team2"], pred["team2"])
 
     msg = (
         f"IPL 2026 Prediction | {pred['team1']} vs {pred['team2']}\n"
         f"Predicted Winner: {winner} ({winner_abbr}) - {confidence:.0f}% confidence\n"
-        f"Win probability: {winner_abbr} {max(pred['team1_prob'], pred['team2_prob']):.0%} - "
-        f"{loser_abbr} {min(pred['team1_prob'], pred['team2_prob']):.0%}"
+        f"Blended: {t1_abbr} {pred['team1_prob']:.0%} - {t2_abbr} {pred['team2_prob']:.0%}"
     )
+
+    # Add Kalshi and model breakdown
+    kalshi_prob = pred.get("kalshi_team1_prob")
+    model_prob = pred.get("model_team1_prob")
+    if kalshi_prob is not None and model_prob is not None:
+        msg += (
+            f"\nKalshi Market: {t1_abbr} {kalshi_prob:.0%} - {t2_abbr} {1-kalshi_prob:.0%}"
+            f"\nOur Model: {t1_abbr} {model_prob:.0%} - {t2_abbr} {1-model_prob:.0%}"
+        )
+
     return msg
 
 
