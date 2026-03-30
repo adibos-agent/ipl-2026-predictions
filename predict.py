@@ -63,12 +63,21 @@ def get_upcoming_matches(hours_ahead=24):
         return pd.DataFrame()
 
     schedule = pd.read_csv(config.SCHEDULE_FILE)
-    schedule["datetime"] = pd.to_datetime(schedule["date"] + " " + schedule["time_ist"])
 
-    now = datetime.now()
+    # Schedule times are in IST (UTC+5:30). Convert to UTC for proper comparison.
+    from zoneinfo import ZoneInfo
+    ist = ZoneInfo("Asia/Kolkata")
+    utc = ZoneInfo("UTC")
+
+    schedule["datetime_ist"] = pd.to_datetime(schedule["date"] + " " + schedule["time_ist"])
+    schedule["datetime_utc"] = schedule["datetime_ist"].apply(
+        lambda dt: dt.replace(tzinfo=ist).astimezone(utc)
+    )
+
+    now_utc = datetime.now(utc)
     upcoming = schedule[
-        (schedule["datetime"] > now) &
-        (schedule["datetime"] <= now + timedelta(hours=hours_ahead))
+        (schedule["datetime_utc"] > now_utc) &
+        (schedule["datetime_utc"] <= now_utc + timedelta(hours=hours_ahead))
     ]
     return upcoming
 
